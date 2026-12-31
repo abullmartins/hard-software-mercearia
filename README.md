@@ -57,4 +57,5 @@ As telas são da versão original, antes da modernização visual.
 
 ## Licença
 
-Ainda não há licença de uso definida: o código está aqui para leitura e portfólio.
+Código sob a [licença MIT](LICENSE). Projeto de fins educacionais. Ícones e bibliotecas de terceiros
+seguem as licenças dos próprios autores.
