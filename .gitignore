@@ -1,0 +1,71 @@
+# Build outputs
+bin/
+build/
+target/
+dist/
+*.class
+
+# IDE metadata
+.metadata/
+.settings/
+nbproject/private/
+.classpath
+.project
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Local config with secrets (created from config.properties.example)
+config.properties
+
+# Runtime log output (logback)
+mercearia*.log
+
+# Subagent-driven-development scratch workspace
+.superpowers/
+
+# Gerado automaticamente pelo maven-shade-plugin a cada build
+dependency-reduced-pom.xml
+
+# --- Integração das IAs, Parte 4: o que não sobe para o GitHub ---
+# Ambientes e bibliotecas instaladas (recriados com requirements.txt / package.json)
+.venv*/
+venv/
+node_modules/
+__pycache__/
+# Código compilado e pacotes gerados
+output/
+# Configuração local, que pode ter senhas (o modelo .env.example sobe)
+.env*
+!.env.example
+# Registros e mídia gerada
+*.log
+downloads/
+*.mp4
+*.mov
+*.webm
+# Pastas de ferramentas
+.idea/
+.vscode/
+.claude/worktrees/
+# Versões antigas grandes
+legado/TCC-original-completo/
+versao-1/
+
+# Configuração local e credenciais: nunca versionar.
+.env
+.env.*
+.mcp.json
+**/.claude/settings.local.json
+**/.claude/.credentials.json
+**/.claude/agent-memory-local/
+**/.claude/agent-memory/
+.claude.json
+claude_desktop_config.json
+.gemini/.env
+.gemini/oauth_creds.json
+.gemini/google_accounts.json
+.codex/auth.json
+.cursor/mcp.json
+.aider*
